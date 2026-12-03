@@ -18,12 +18,11 @@ Commit:      1eff23433e73 | cve-2026-99448 (cvss3.1 7.8)
 
 vhost: reject used ring batches larger than the ring
 
-Reported an in-order used-ring dirty-logging index wrap bug in vhost
-where oversized mergeable-RX batches could corrupt VMM dirty-log bitmap
-memory past the registered ring boundary (Reported-by).
+Reported an oversized used-ring batch bug in vhost that could lead to
+out-of-bounds writes on the used ring and dirty-log bitmap.
 
 Subsystem:   drivers/vhost
-Commit:      700737df3b82
+Commit:      700737df3b82 (Reported-by)
 
 # Windows Evasion
 
