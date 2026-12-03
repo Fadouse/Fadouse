@@ -16,6 +16,15 @@ out-of-bounds reads and writes when parsing crafted filesystem images.
 Subsystem:   fs/ufs
 Commit:      1eff23433e73 | cve-2026-99448 (cvss3.1 7.8)
 
+vhost: reject used ring batches larger than the ring
+
+Reported an in-order used-ring dirty-logging index wrap bug in vhost
+where oversized mergeable-RX batches could corrupt VMM dirty-log bitmap
+memory past the registered ring boundary (Reported-by).
+
+Subsystem:   drivers/vhost
+Commit:      700737df3b82
+
 # Windows Evasion
 
 rop-syscall-kit: my first project to bypass elastic defend :)
