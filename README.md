@@ -14,7 +14,7 @@ Reported an oversized used-ring batch bug in vhost that could lead to
 out-of-bounds writes on the used ring and dirty-log bitmap.
 
 Subsystem:   drivers/vhost
-Commit:      700737df3b82 (Reported-by)
+Commit:      700737df3b82 | cve-2026-143490
 
 ufs: use u64 for directory size in ufs_last_byte
 
@@ -22,7 +22,7 @@ Fixed a 64-bit directory-size truncation in UFS that could lead to
 out-of-bounds reads and writes when parsing crafted filesystem images.
 
 Subsystem:   fs/ufs
-Commit:      1eff23433e73 | cve-2026-99448 (cvss3.1 7.8)
+Commit:      1eff23433e73 | cve-2026-99448
 
 erofs: validate fsoffset alignment and fix metadata reads
 
