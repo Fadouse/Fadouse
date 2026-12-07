@@ -8,6 +8,14 @@ Harness and Agentic
 
 # Linux Kernel
 
+vhost: reject used ring batches larger than the ring
+
+Reported an oversized used-ring batch bug in vhost that could lead to
+out-of-bounds writes on the used ring and dirty-log bitmap.
+
+Subsystem:   drivers/vhost
+Commit:      700737df3b82 (Reported-by)
+
 ufs: use u64 for directory size in ufs_last_byte
 
 Fixed a 64-bit directory-size truncation in UFS that could lead to
@@ -16,13 +24,21 @@ out-of-bounds reads and writes when parsing crafted filesystem images.
 Subsystem:   fs/ufs
 Commit:      1eff23433e73 | cve-2026-99448 (cvss3.1 7.8)
 
-vhost: reject used ring batches larger than the ring
+erofs: validate fsoffset alignment and fix metadata reads
 
-Reported an oversized used-ring batch bug in vhost that could lead to
-out-of-bounds writes on the used ring and dirty-log bitmap.
+Fixed late fsoffset validation and unadjusted metadata reads in EROFS
+that could lead to out-of-bounds reads when mounting block-backed images.
 
-Subsystem:   drivers/vhost
-Commit:      700737df3b82 (Reported-by)
+Subsystem:   fs/erofs
+Commit:      83e569b475d3
+
+net/sched: act_ife: return -EAGAIN after dropping rtnl_lock in load_metaops_and_vet()
+
+Fixed an RTNL-unlock race in TC IFE metadata autoloading that could
+lead to a use-after-free during concurrent filter replacement.
+
+Subsystem:   net/sched
+Commit:      d35a725a7c96
 
 # Windows Evasion
 
