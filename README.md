@@ -32,14 +32,6 @@ that could lead to out-of-bounds reads when mounting block-backed images.
 Subsystem:   fs/erofs
 Commit:      83e569b475d3
 
-net/sched: act_ife: return -EAGAIN after dropping rtnl_lock in load_metaops_and_vet()
-
-Fixed an RTNL-unlock race in TC IFE metadata autoloading that could
-lead to a use-after-free during concurrent filter replacement.
-
-Subsystem:   net/sched
-Commit:      d35a725a7c96
-
 # Windows Evasion
 
 rop-syscall-kit: my first project to bypass elastic defend :)
@@ -55,4 +47,8 @@ fadouse/native-obfuscation: a fork of radioegor146/native-obfuscator with additi
 
 riemann-agent: an efficient agent harness with programmatic calls, persistence, and friendly ui/ux.
 pi-math: render complex latex in a tui for pi.
+
+# Research
+
+geometry-certified-attention: why high-dimensional key pruning hits a nuclear-norm wall and how frozen-l2 value compression escapes it, formalized in lean 4.
 ```
