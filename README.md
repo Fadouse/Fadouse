@@ -8,13 +8,11 @@ Harness and Agentic
 
 # Linux Kernel
 
-vhost: reject used ring batches larger than the ring
 Reported an oversized used-ring batch bug in vhost that could lead to
 out-of-bounds writes on the used ring and dirty-log bitmap.
 Subsystem:   drivers/vhost
 Commit:      700737df3b82 | cve-2026-143490 (ubuntu critical, cvss 9.4)
 
-ufs: use u64 for directory size in ufs_last_byte
 Fixed a 64-bit directory-size truncation in UFS that could lead to
 out-of-bounds reads and writes when parsing crafted filesystem images.
 Subsystem:   fs/ufs
