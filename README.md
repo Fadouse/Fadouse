@@ -1,36 +1,43 @@
+```text
+From:   YanXin Li <fadouse@pm.me>
+Age:    17
+Focus:  Kernel Security, Evasion & Defense, Agent Harnesses, ML Theory
+```
+
+## Linux Kernel
 
 ```text
-YanXin Li <fadouse@pm.me>
-17 years old
+[REPORT] vhost: oversized used-ring batches
+    Potential out-of-bounds writes to the used ring and dirty-log bitmap.
 
-Evasion and Defense
-Harness and Agentic
+    Subsystem:  drivers/vhost
+    Commit:     700737df3b82
+    CVE:        CVE-2026-143490 | CVSS 9.4 (Ubuntu Critical)
 
-# Linux Kernel
+[PATCH] ufs: fix 64-bit directory size truncation
+    Prevent out-of-bounds reads and writes on crafted filesystem images.
 
-Reported an oversized used-ring batch bug in vhost that could lead to
-out-of-bounds writes on the used ring and dirty-log bitmap.
-Subsystem:   drivers/vhost
-Commit:      700737df3b82 | cve-2026-143490 (ubuntu critical, cvss 9.4)
-
-Fixed a 64-bit directory-size truncation in UFS that could lead to
-out-of-bounds reads and writes when parsing crafted filesystem images.
-Subsystem:   fs/ufs
-Commit:      1eff23433e73 | cve-2026-99448 (cvss 7.8)
-
-# Windows Evasion
-rop-syscall-kit: my first project to bypass elastic defend :)
-one-real-call (release soon): proxy calling compatible with intel cet, ibt, cfg, and related windows mitigations.
-neko-c2 (release soon): fully w^x vm interpreter, cross-platform, extremely small (payload at few kb) c2 framework.
-
-# Obfuscation
-neko-obfuscation: an ai-native, advanced java bytecode and jni-free native obfuscator.
-fadouse/native-obfuscation: a fork of radioegor146/native-obfuscator with additional features.
-
-# Harness and Agent
-riemann-agent: an efficient agent harness with programmatic calls, persistence, and friendly ui/ux.
-pi-math: render complex latex in a tui for pi.
-
-# Research
-geometry-certified-attention: why high-dimensional key pruning hits a nuclear-norm wall and how frozen-l2 value compression escapes it, formalized in lean 4.
+    Subsystem:  fs/ufs
+    Commit:     1eff23433e73
+    CVE:        CVE-2026-99448 | CVSS 7.8
 ```
+
+## Windows Evasion
+
+- `rop-syscall-kit` — My first Elastic Defend bypass project :)
+- `one-real-call` — Windows proxy calling compatible with Intel CET, IBT and CFG. *(WIP)*
+- `neko-c2` — Cross-platform C2 framework with a W^X VM interpreter and a payload of a few KB. *(WIP)*
+
+## Obfuscation
+
+- `neko-obfuscation` — AI-native Java bytecode and JNI-free native obfuscator.
+- `fadouse/native-obfuscation` — Extended fork of `radioegor146/native-obfuscator`.
+
+## Harnesses & Agents
+
+- `riemann-agent` — Lightweight agent harness with programmatic tool calls, persistence and a clean UI.
+- `pi-math` — LaTeX math rendering in Pi's terminal UI.
+
+## Research
+
+- [`geometry-certified-attention`](https://github.com/Fadouse/geometry-certified-attention) — Tight query bounds, optimal recovery and computational limits of certified softmax attention. Formalized in Lean 4.
