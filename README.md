@@ -19,6 +19,19 @@ Focus:  Kernel Security, Evasion & Defense, Agent Harnesses, ML Theory
     Subsystem:  fs/ufs
     Commit:     1eff23433e73
     CVE:        CVE-2026-99448 | CVSS 7.8
+
+[PATCH] erofs: validate fsoffset alignment and fix metadata reads
+    Prevent out-of-bounds reads of the superblock, checksum, and metadata on block-backed mounts.
+
+    Subsystem:  fs/erofs
+    Commit:     c9f1f6a547f6
+
+[PATCH] iommufd: reject mmap() of not-yet-finalized objects with iommufd_try_inc_users()
+    Prevent slab-use-after-free when racing mmap() against an aborted object creation ioctl.
+
+    Subsystem:  drivers/iommu/iommufd
+    Commit:     0119a233c428
+
 ```
 
 ## Windows Evasion
