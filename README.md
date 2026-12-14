@@ -1,6 +1,5 @@
 ```text
 From:   YanXin Li <fadouse@pm.me>
-Age:    17
 Focus:  Kernel Security, Evasion & Defense, Agent Harnesses, ML Theory
 ```
 
@@ -25,8 +24,6 @@ Focus:  Kernel Security, Evasion & Defense, Agent Harnesses, ML Theory
 ## Windows Evasion
 
 - `rop-syscall-kit` — My first Elastic Defend bypass project :)
-- `one-real-call` — Windows proxy calling compatible with Intel CET, IBT and CFG. *(WIP)*
-- `neko-c2` — Cross-platform C2 framework with a W^X VM interpreter and a payload of a few KB. *(WIP)*
 
 ## Obfuscation
 
