@@ -31,7 +31,6 @@ Focus:  Kernel Security, Evasion & Defense, Agent Harnesses, ML Theory
 
     Subsystem:  drivers/iommu/iommufd
     Commit:     0119a233c428
-
 ```
 
 ## Windows Evasion
