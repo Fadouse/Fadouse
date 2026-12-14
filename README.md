@@ -7,7 +7,7 @@ Focus:  Kernel Security, Evasion & Defense, Agent Harnesses, ML Theory
 
 ```text
 [REPORT] vhost: oversized used-ring batches
-    Potential out-of-bounds writes to the used ring and dirty-log bitmap.
+    Prevent out-of-bounds writes to the used ring and dirty-log bitmap.
 
     Subsystem:  drivers/vhost
     Commit:     700737df3b82
