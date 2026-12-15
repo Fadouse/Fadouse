@@ -33,6 +33,11 @@ Focus:  Kernel Security, Evasion & Defense, Agent Harnesses, ML Theory
     Commit:     0119a233c428
 ```
 
+## Bug Bounty
+```
+[REPORT] Tencent QQ remote out-of-bounds write via crafted media image.
+```
+
 ## Windows Evasion
 
 - `rop-syscall-kit` — My first Elastic Defend bypass project :)
@@ -46,6 +51,7 @@ Focus:  Kernel Security, Evasion & Defense, Agent Harnesses, ML Theory
 
 - `riemann-agent` — Lightweight agent harness with programmatic tool calls, persistence and a clean UI.
 - `pi-math` — LaTeX math rendering in Pi's terminal UI.
+
 
 ## Research
 
