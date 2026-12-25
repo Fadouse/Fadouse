@@ -25,6 +25,7 @@ Focus:  Kernel Security, Evasion & Defense, Agent Harnesses, ML Theory
 
     Subsystem:  fs/erofs
     Commit:     c9f1f6a547f6
+    CVE:         CVE-2026-146246 | CVSS 5.1
 
 [PATCH] iommufd: reject mmap() of not-yet-finalized objects with iommufd_try_inc_users()
     Prevent slab-use-after-free when racing mmap() against an aborted object creation ioctl.
