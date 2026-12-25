@@ -6,14 +6,14 @@ Focus:  Kernel Security, Evasion & Defense, Agent Harnesses, ML Theory
 ## Linux Kernel
 
 ```text
-[REPORT] vhost: oversized used-ring batches
+[REPORT] vhost: reject used ring batches larger than the ring
     Prevent out-of-bounds writes to the used ring and dirty-log bitmap.
 
     Subsystem:  drivers/vhost
     Commit:     700737df3b82
     CVE:        CVE-2026-143490 | CVSS 9.4 (Ubuntu Critical)
 
-[PATCH] ufs: fix 64-bit directory size truncation
+[PATCH] ufs: use u64 for directory size in ufs_last_byte
     Prevent out-of-bounds reads and writes on crafted filesystem images.
 
     Subsystem:  fs/ufs
